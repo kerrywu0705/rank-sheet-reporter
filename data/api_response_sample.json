@@ -1,0 +1,131 @@
+{
+  "meta": {
+    "errors": []
+  },
+  "data": {
+    "9001": {
+      "searchTerm": "apuestas",
+      "results": [
+        {
+          "position": 1,
+          "feature": "classicLink",
+          "url": "https://www.goldlinecasino.com.ar/",
+          "title": "Apuestas - Goldlinecasino",
+          "attributes": {
+            "title": "Apuestas - Goldlinecasino",
+            "url": "https://www.goldlinecasino.com.ar/"
+          }
+        },
+        {
+          "position": 2,
+          "feature": "classicLink",
+          "url": "https://www.nordvikbet.com.ar/apuestas/",
+          "title": "Apuestas | Nordvik Bet",
+          "attributes": {
+            "title": "Apuestas | Nordvik Bet",
+            "url": "https://www.nordvikbet.com.ar/apuestas/"
+          }
+        },
+        {
+          "position": 3,
+          "feature": "classicLink",
+          "url": "https://www.newsdaily24.com/apuestas/",
+          "title": "Apuestas - Newsdaily24",
+          "attributes": {
+            "title": "Apuestas - Newsdaily24",
+            "url": "https://www.newsdaily24.com/apuestas/"
+          }
+        },
+        {
+          "position": null,
+          "feature": "peopleAlsoAsk",
+          "url": null,
+          "title": null,
+          "attributes": null
+        },
+        {
+          "position": 4,
+          "feature": "classicLink",
+          "url": "https://www.casinoguide.com.ar/",
+          "title": "Apuestas - Casinoguide",
+          "attributes": {
+            "title": "Apuestas - Casinoguide",
+            "url": "https://www.casinoguide.com.ar/"
+          }
+        },
+        {
+          "position": 5,
+          "feature": "classicLink",
+          "url": "https://www.reddit.com/",
+          "title": "Reddit - apuestas",
+          "attributes": {
+            "title": "Reddit - apuestas",
+            "url": "https://www.reddit.com/"
+          }
+        }
+      ]
+    },
+    "9002": {
+      "searchTerm": "casino online",
+      "results": [
+        {
+          "position": 1,
+          "feature": "classicLink",
+          "url": "https://www.redkitebet.com.ar/",
+          "title": "Casino online - Redkitebet",
+          "attributes": {
+            "title": "Casino online - Redkitebet",
+            "url": "https://www.redkitebet.com.ar/"
+          }
+        },
+        {
+          "position": 2,
+          "feature": "classicLink",
+          "url": "https://www.newsdaily24.com/",
+          "title": "Casino online - Newsdaily24",
+          "attributes": {
+            "title": "Casino online - Newsdaily24",
+            "url": "https://www.newsdaily24.com/"
+          }
+        },
+        {
+          "position": 3,
+          "feature": "classicLink",
+          "url": "https://www.youtube.com/casino-online/",
+          "title": "Youtube - casino online",
+          "attributes": {
+            "title": "Youtube - casino online",
+            "url": "https://www.youtube.com/casino-online/"
+          }
+        },
+        {
+          "position": null,
+          "feature": "peopleAlsoAsk",
+          "url": null,
+          "title": null,
+          "attributes": null
+        },
+        {
+          "position": 4,
+          "feature": "classicLink",
+          "url": "https://www.instagram.com/",
+          "title": "Instagram - casino online",
+          "attributes": {
+            "title": "Instagram - casino online",
+            "url": "https://www.instagram.com/"
+          }
+        },
+        {
+          "position": 5,
+          "feature": "classicLink",
+          "url": "https://www.sportsnews-hub.com/",
+          "title": "Casino online - Sportsnews Hub",
+          "attributes": {
+            "title": "Casino online - Sportsnews Hub",
+            "url": "https://www.sportsnews-hub.com/"
+          }
+        }
+      ]
+    }
+  }
+}
